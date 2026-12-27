@@ -17,6 +17,8 @@ instance/
 
 # Environment variables / secrets
 .env
+.env.*
+.vercel/
 
 # OS files
 .DS_Store
@@ -47,5 +49,6 @@ htmlcov/
 
 # Local runtime databases (created automatically by the app)
 score.db
+score.db-*
 *.sqlite
 *.sqlite3
