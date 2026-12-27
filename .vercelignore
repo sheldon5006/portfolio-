@@ -1,0 +1,10 @@
+.env
+.env.*
+score.db
+score.db-*
+*.sqlite
+*.sqlite3
+.venv/
+venv/
+__pycache__/
+tests/

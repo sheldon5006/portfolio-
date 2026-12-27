@@ -1,4 +1,4 @@
-from flask import Blueprint, render_template, request, jsonify, send_from_directory
+from flask import Blueprint, render_template, request, jsonify, send_from_directory, current_app
 import requests
 import os
 
@@ -17,7 +17,8 @@ def index():
 
 @portfolio_bp.route("/resume")
 def resume():
-    return send_from_directory("static/resume", "Sheldon_DSouza_CV.pdf", as_attachment=True)
+    return send_from_directory(os.path.join(current_app.static_folder, "resume"),
+                               "Sheldon_DSouza_CV.pdf", as_attachment=True)
 
 @portfolio_bp.route("/api/asciibar", methods=["POST"])
 def api_asciibar():
